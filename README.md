@@ -161,7 +161,7 @@ The Docker image is published to GitHub Container Registry.
 **Image repository:**
 
 ```text
-ghcr.io/actt/cloud-native-fastapi
+ghcr.io/Vanitha-G4/cloud-native-fastapi
 ```
 
 The workflow publishes two tags:
